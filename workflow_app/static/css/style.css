@@ -1,0 +1,41 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.main.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* vertical centering */
+  align-items: center;      /* horizontal centering */
+  height: 100vh;            /* full viewport height */
+  text-align: center;
+}
+
+/* Optional: style the form and inputs a bit */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 300px;
+}
+
+input[type="text"],
+input[type="email"]{
+  padding: 1px;
+  font-size: 1rem;
+}
+
+input.btn.btn-primary {
+  padding: 8px;
+  font-size:medium;
+  cursor: pointer;
+  width: 40%;
+  margin-left:30%;
+  margin-top: 4%;
+
+}
+
+
+
+
